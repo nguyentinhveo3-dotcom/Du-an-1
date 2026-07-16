@@ -1,0 +1,6 @@
+{
+  "name": "Cụm 5285 - OS Workspace",
+  "description": "Cổng thông tin vận hành và kho ứng dụng Cụm 5285 - MWG, thiết kế sang trọng, tối ưu hóa trải nghiệm người dùng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
